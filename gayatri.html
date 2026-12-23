@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>Forever ❤️</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#story">Our Story</a>
+            <a href="#details">Details</a>
+            <a href="#rsvp">RSVP</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p>WE ARE GETTING MARRIED</p>
+        <h1>Arjun <span>&</span> Priya</h1>
+        <h3>Two Souls, One Heart ❤️</h3>
+        <p>Join us to celebrate our special day</p>
+        <h2>25 December 2027</h2>
+        <a href="#details" class="btn">View Invitation</a>
+    </div>
+</section>
+
+<section id="story" class="story">
+    <h2>Our Love Story</h2>
+    <p>
+        Every love story is beautiful, but ours is our favourite.
+        Two hearts met and decided to walk together forever.
+        We invite you to be part of our beautiful journey.
+    </p>
+</section>
+
+<section class="countdown">
+    <h2>Wedding Countdown</h2>
+    <div class="timer">
+        <div><h2 id="days">00</h2><p>Days</p></div>
+        <div><h2 id="hours">00</h2><p>Hours</p></div>
+        <div><h2 id="minutes">00</h2><p>Minutes</p></div>
+        <div><h2 id="seconds">00</h2><p>Seconds</p></div>
+    </div>
+</section>
+
+<section id="details" class="details">
+    <h2>Wedding Details</h2>
+    <div class="detail-card">
+        <h3>💍 Wedding Ceremony</h3>
+        <p>Date: 25 December 2027</p>
+        <p>Time: 10:00 AM</p>
+        <p>Venue: Royal Garden Function Hall</p>
+        <p>Location: Anakapalli, Andhra Pradesh</p>
+    </div>
+    <div class="detail-card">
+        <h3>🎉 Reception</h3>
+        <p>Date: 24 December 2027</p>
+        <p>Time: 6:00 PM</p>
+        <p>Venue: Royal Garden Function Hall</p>
+    </div>
+</section>
+
+<section class="gallery">
+    <h2>Beautiful Memories</h2>
+    <div class="photos">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600" alt="Wedding flowers">
+        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600" alt="Wedding celebration">
+        <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=600" alt="Wedding ceremony">
+    </div>
+</section>
+
+<section id="rsvp" class="rsvp">
+    <h2>Join Our Celebration ❤️</h2>
+    <p>We would love to celebrate with you!</p>
+
+    <form id="rsvpForm">
+        <input type="text" id="guestName" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <select id="attendance" required>
+            <option value="">Will you attend?</option>
+            <option value="Yes">Yes, I will attend</option>
+            <option value="No">Sorry, I cannot attend</option>
+        </select>
+        <button type="submit">Submit RSVP</button>
+    </form>
+    <p id="message"></p>
+</section>
+
+<footer>
+    <h2>Arjun & Priya ❤️</h2>
+    <p>Made with love. Together Forever.</p>
+    <p>© 2027 Wedding Invitation</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
